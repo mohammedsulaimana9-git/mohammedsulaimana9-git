@@ -10,7 +10,7 @@
 
 An interactive AI model that detects whether an object detected by sonar is a **Rock** or a **Mine**, built using:
 - 🧠 Logistic Regression  
-- 🧩 NumPy, Pandas, Matplotlib, Scikit-learn  
+- 🧩 NumPy, Pandas, Matplotlib, Scikit-learn, Streamlit
  
 
 **Check it out here 👉 [Submarine Sonar AI Project](https://github.com/mohammedsulaimana9-git/Submarine-Sonar-AI-project)**
@@ -18,17 +18,23 @@ An interactive AI model that detects whether an object detected by sonar is a **
 ---
 
 ### 🛠️ Tech Stack
-![Python]
-![Pandas]
-![NumPy]
-![Scikit-learn]
+Python
+NumPy
+Pandas
+Matplotli
+Scikit-learn
+Streamlit
 
 
 ---
 
 ### 📫 Connect with Me
+
+
 [![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github)](https://github.com/mohammedsulaimana9-git)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammedsulaimana9@gmail.com)
+
+
 
 
 <!--
